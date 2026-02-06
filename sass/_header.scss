@@ -1,0 +1,102 @@
+header{
+    background-color: #0A2640;
+    padding: 56px 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    height: 798px;
+    .brend{
+        display: flex;
+        justify-content: center;
+    }
+    .head{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        h1{
+            font-family: Manrope;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+color: #fff;
+line-height: 72px;
+letter-spacing: 0%;
+vertical-align: middle;
+        }
+        p{
+            font-family: Open Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+color: #F1F1F1;
+line-height: 28px;
+letter-spacing: 0%;
+        }
+        .buy{
+background: #65E4A3;
+border: 2px solid #69E6A6;
+font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+color: #0A2640;
+line-height: 28px;
+letter-spacing: 0%;
+vertical-align: middle;
+opacity: 1;
+border-radius: 56px;
+padding-top: 16px;
+padding-right: 56px;
+padding-bottom: 16px;
+padding-left: 56px;
+gap: 8px;
+border-width: 2px;
+        }
+        .exp{
+border: 2px solid #FFFFFF;
+opacity: 1;
+border-radius: 56px;
+padding-top: 16px;
+padding-right: 56px;
+padding-bottom: 16px;
+padding-left: 56px;
+gap: 8px;
+border-width: 2px;
+background: none;
+font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+color: #fff;
+line-height: 28px;
+letter-spacing: 0%;
+vertical-align: middle;
+        }
+        .headtext{
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            .btns{
+                display: flex;
+                gap: 24px;
+                margin-top: 24px;
+            }
+        }
+        .headimg{
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            .img2{
+                display: flex;
+                align-items: center;
+                gap: 38px;
+            }
+        }
+    }
+}
+    .headback{
+        position: absolute;
+        z-index: -00;
+        margin-top: -900px;
+        margin-left: 890px;
+    }

@@ -1,0 +1,11 @@
+footer{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    padding: 100px 100px;
+    .logot{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+}

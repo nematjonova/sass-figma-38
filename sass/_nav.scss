@@ -1,0 +1,30 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .links{
+        display: flex;
+        gap: 40px;
+        align-items: center;
+        button{
+opacity: 1;
+border-radius: 24px;
+padding-top: 8px;
+padding-right: 40px;
+padding-bottom: 8px;
+padding-left: 40px;
+gap: 8px;
+border-width: 2px;
+background-color: #fff;
+border: 2px solid #FFFFFF;
+font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+color: #0A2640;
+line-height: 24px;
+letter-spacing: 0%;
+
+        }
+    }
+}

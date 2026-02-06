@@ -1,0 +1,72 @@
+.first{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 150px;
+    .card{
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        .cardtext{
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+    }
+}
+.second{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 150px;
+    .secondtext{
+        display: flex;
+        flex-direction: column;
+        gap: 45px;
+        .true{
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+    }
+}
+.third{
+    background-color: #0A2640;
+    height: 797px;
+        h1{
+            font-family: Manrope;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+color: #fff;
+text-align: center;
+letter-spacing: 0%;
+        }
+        .texts{
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+        }
+        padding: 98px 150px;
+        display: flex;
+        flex-direction: column;
+        gap: 72px;
+        .cards{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            .card{
+                box-shadow: 0px 12px 32px 0px #0000001F;
+background-color: #fff;
+opacity: 1;
+top: 3755px;
+left: 150px;
+border-radius: 12px;
+gap: 40px;
+padding: 40px;
+display: flex;
+flex-direction: column;
+gap: 40px;
+            }
+        }
+}
